@@ -403,5 +403,12 @@
     "link": "https://forums.homecomingservers.com/topic/66822-issue-29-page-1-and-sg-bases",
     "summary": "From the Beta notes on Issue 29, Page 1: Quote Supergroups Shard Transfers When the last member of a supergroup transfers to another shard, the supergroup now moves with them. Will this mean that we now have a way to transfer an SG base from one server to another, even if it is a bit involved?",
     "date": "2026-12-22T22:55:25Z"
+  },
+  {
+    "forum": "Base Construction",
+    "title": "Hiding Teleport Beacon Names",
+    "link": "https://forums.homecomingservers.com/topic/66871-hiding-teleport-beacon-names",
+    "summary": "Hello, I need help figuring out how to hide the name of the teleport beacon. I know how to hide the beacon itself. You just stick it into the floor, real easy. But when I do that it still has \"Point Aleph\" floating above the beacon. What I want to do his hide teleport beacons around my base. The idea is that when you click on the picture of the shark it teleports you to a hidden room. It loses some of the mystique when the picture of the shark has \"Aleph Point\" floating above its head. Is there ",
+    "date": "2026-12-28T14:29:28Z"
   }
 ]
